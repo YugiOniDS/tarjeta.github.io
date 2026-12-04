@@ -1,0 +1,50 @@
+/* 1. Estilos para el fondo y la letra general de la página */
+body {
+    background-color: #eef2f3;   /* Fondo gris claro suave */
+    font-family: Arial, sans-serif; /* Tipografía moderna sin serifas */
+    padding: 50px;
+    margin: 0;
+}
+
+/* 2. Transformamos el <div> en una tarjeta centrada con fondo blanco */
+.tarjeta {
+    background-color: #ffffff;   /* Fondo blanco */
+    max-width: 350px;            /* Ancho máximo de la tarjeta */
+    margin: 0 auto;              /* Centra la tarjeta horizontalmente */
+    padding: 25px;               /* Relleno interno */
+    border-radius: 12px;         /* Esquinas redondeadas */
+    text-align: center;          /* Centra todo el texto interno */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra elegante */
+}
+
+/* 3. Estilizamos el título principal */
+h1 {
+    color: #2c3e50;              /* Azul oscuro */
+    margin-bottom: 5px;
+}
+
+/* 4. Estilizamos el subtítulo */
+.subtitulo {
+    color: #7f8c8d;              /* Gris intermedio */
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* 5. Estilizamos el botón / enlace */
+.boton {
+    display: inline-block;
+    background-color: #3498db;   /* Azul vistoso */
+    color: #ffffff;              /* Texto blanco */
+    padding: 10px 20px;
+    text-decoration: none;       /* Quita la línea inferior */
+    border-radius: 6px;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #2980b9;   /* Azul más oscuro al pasar el ratón */
+}
